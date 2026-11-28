@@ -13,7 +13,7 @@ works as an analog throttle in racing games, through the right stick.
 
 ## Install
 
-1. Download `sys-con-<version>.zip` from the [releases page](https://github.com/nikchester/sys-con/releases).
+1. Download `sys-con-<version>.zip` from the [releases page](https://github.com/nikchester/analog-trigger-for-switch/releases).
 2. Extract it to the root of the SD card. Overwrite existing files.
 3. Reboot the console.
 4. Plug in the controller.
